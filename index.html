@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polish Post Pilot — Terms of Use & Privacy Policy</title>
+  <meta name="description" content="Terms of Use and Privacy Policy for Polish Post Pilot (car wash booking & management)." />
+  <meta name="theme-color" content="#0a5fa6" />
+  <style>
+    :root{
+      --ink:#0d1b2a; --foam:#e6f4ff; --water:#1272c8; --deep:#073b74; --mint:#b8ffe3; --card:#ffffffee; --ring:rgba(18,114,200,.2); --shadow:0 10px 30px rgba(7,59,116,.15); --radius:22px
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--ink);
+      background: radial-gradient(1100px 600px at 10% -10%, #c5ebff 0%, transparent 60%),
+                  radial-gradient(800px 500px at 110% -30%, #e3ffd9 0%, transparent 65%),
+                  linear-gradient(180deg, #f8fbff 0%, #eef7ff 100%);
+      overflow-x:hidden;
+    }
+    .bubble{ position:fixed; inset:auto -10vw -10vh auto; width:45vmax; height:45vmax; pointer-events:none; filter:blur(40px); opacity:.45; z-index:-1;
+      background: radial-gradient(circle at 30% 30%, rgba(184,255,227,.9), transparent 45%),
+                  radial-gradient(circle at 65% 65%, rgba(18,114,200,.45), transparent 55%),
+                  radial-gradient(circle at 75% 35%, rgba(255,255,255,.8), transparent 35%);
+      animation: float 38s linear infinite; mix-blend-mode:multiply;}
+    .bubble:nth-child(2){ left:-15vw; bottom:-5vh; width:55vmax; height:55vmax; animation-duration:52s; opacity:.35;}
+    @keyframes float{ from{ transform:translate3d(0,0,0) rotate(0deg);} to{ transform:translate3d(-6vw,-8vh,0) rotate(360deg);} }
+
+    header{ position:relative; padding:24px clamp(16px, 4vw, 64px); display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand{ display:flex; align-items:center; gap:14px; text-decoration:none; color:inherit; }
+    .logo{ width:44px; height:44px; border-radius:12px; background:
+      radial-gradient(70% 90% at 70% 20%, #fff, #c8ecff 60%, #78c0ff 100%), linear-gradient(135deg, #1272c8, #00b3ff);
+      box-shadow: inset 0 0 0 2px rgba(255,255,255,.7), 0 8px 20px rgba(18,114,200,.35); position:relative; overflow:hidden; }
+    .logo:after{ content:""; position:absolute; inset:8px; border-radius:9px; background: conic-gradient(from 60deg, rgba(255,255,255,.9), transparent 30% 60%, rgba(255,255,255,.6)); mix-blend-mode:overlay;}
+    .wordmark{ font-weight:800; letter-spacing:.2px; font-size: clamp(18px, 2.2vw, 22px); }
+    .tag{ font-size:12px; opacity:.7 }
+
+    main{ padding: clamp(28px, 6vw, 80px) clamp(16px, 4vw, 64px) 64px; }
+    .glass{ background: linear-gradient(180deg, rgba(255,255,255,.75), rgba(255,255,255,.55)); border:1px solid rgba(255,255,255,.8); backdrop-filter: blur(12px); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+    h1{ font-size: clamp(28px, 5vw, 56px); line-height:1.05; margin:0 0 12px; letter-spacing:-.5px; }
+    h2{ font-size: clamp(22px, 3vw, 30px); margin: 28px 0 10px }
+    h3{ margin: 16px 0 8px }
+    p{ margin:10px 0; opacity:.92 }
+    ul{ margin: 8px 0 16px 20px }
+
+    .two{ display:grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 28px); }
+    @media (max-width: 980px){ .two{ grid-template-columns:1fr } }
+
+    .section{ padding:22px; background:var(--card); border:1px solid var(--ring); border-radius:var(--radius); box-shadow: var(--shadow); }
+    .badge{ display:inline-block; font-size:12px; font-weight:700; letter-spacing:.2px; padding:6px 10px; border-radius:999px; background:linear-gradient(135deg, var(--water), #27b0ff); color:#fff; }
+    .kudos{ font-size: 12px; opacity:.75 }
+    .legal{ font-size: 13px; opacity:.8; }
+
+    .wave{ height:160px; background: radial-gradient(65px 45px at 10% 40%, rgba(255,255,255,.8), transparent 60%), radial-gradient(45px 30px at 40% 70%, rgba(255,255,255,.8), transparent 60%), radial-gradient(80px 60px at 70% 40%, rgba(255,255,255,.8), transparent 60%), linear-gradient(180deg, rgba(18,114,200,.08), rgba(18,114,200,.0)); mask: radial-gradient(100% 160px at 50% -30px, black 60%, transparent 61%); }
+
+    .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  </style>
+</head>
+<body>
+  <div class="bubble" aria-hidden="true"></div>
+  <div class="bubble" aria-hidden="true"></div>
+
+  <header aria-label="Header">
+    <a class="brand" href="#top">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <div class="wordmark">Polish Post Pilot</div>
+        <div class="tag">Terms of Use & Privacy</div>
+      </div>
+    </a>
+  </header>
+
+  <main>
+    <section class="section glass">
+      <h1>Terms of Use & Privacy Policy</h1>
+      <p><span class="badge">Effective date: 10.11.2025</span></p>
+      <p>Welcome to <strong>Polish Post Pilot</strong> (the “App”). These Terms of Use (the “Terms”) and the Privacy Policy (collectively, the “Agreement”) govern your use of the App, which helps customers discover and book car wash services and assists wash operators with simple scheduling and client management.</p>
+      <p class="legal"><em>Developer:</em> Kramarenko Olena — 17 Rishelievska Street, Odessa 65023, Україна • Email: <a href="mailto:ngoannhan3626@gmail.com">ngoannhan3626@gmail.com</a> • Phone: <a href="tel:+134613669989">+134613669989</a> / <a href="tel:+18726399824">+18726399824</a>.</p>
+    </section>
+
+    <div class="two" style="margin-top:20px">
+      <section class="section">
+        <h2>1) Terms of Use</h2>
+        <h3>1.1 Acceptance</h3>
+        <p>By installing or using the App you agree to this Agreement. If you do not agree, do not use the App.</p>
+        <h3>1.2 Eligibility</h3>
+        <p>You must be at least 16 years old (or the age of digital consent in your country) to use the App.</p>
+        <h3>1.3 Account & Security</h3>
+        <ul>
+          <li>Provide accurate information and keep credentials confidential.</li>
+          <li>You are responsible for all activity under your account.</li>
+        </ul>
+        <h3>1.4 Booking Platform</h3>
+        <ul>
+          <li>The App connects users with independent car wash providers. We do not own or operate these businesses.</li>
+          <li>Availability, pricing, quality and timing of services are set by providers.</li>
+          <li>In‑app bookings generate confirmations and reminders; please arrive on time or follow the provider’s cancellation policy.</li>
+        </ul>
+        <h3>1.5 Fees & Payments</h3>
+        <ul>
+          <li>Some features may be paid. Third‑party processors may handle payments under their own terms and privacy.</li>
+          <li>Taxes and fees (if any) are shown at checkout.</li>
+        </ul>
+        <h3>1.6 Acceptable Use</h3>
+        <ul>
+          <li>No unlawful, harmful, or abusive behavior; do not attempt to disrupt the App.</li>
+          <li>Do not post others’ personal data without consent.</li>
+        </ul>
+        <h3>1.7 Intellectual Property</h3>
+        <p>The App, logos, and content are owned by the Developer and licensors. You receive a limited, revocable, non‑transferable license to use the App on iOS devices you own or control.</p>
+        <h3>1.8 Third‑Party Links</h3>
+        <p>The App may link to external sites or services. We are not responsible for their content or policies.</p>
+        <h3>1.9 Disclaimers</h3>
+        <p>The App is provided “as is”. To the fullest extent permitted by law, we disclaim warranties of merchantability, fitness for a particular purpose, and non‑infringement.</p>
+        <h3>1.10 Limitation of Liability</h3>
+        <p>To the maximum extent permitted by law, our total liability for any claims relating to the App will not exceed the amount you paid to use the App in the 12 months before the claim (or USD $0 if none).</p>
+        <h3>1.11 Termination</h3>
+        <p>We may suspend or terminate access for breach of the Agreement or to protect users. You may stop using the App at any time.</p>
+        <h3>1.12 Changes</h3>
+        <p>We may update the Agreement. We will post the new date above; continued use means acceptance.</p>
+        <h3>1.13 Governing Law</h3>
+        <p>Unless local consumer law requires otherwise, this Agreement is governed by the laws of Ukraine, without regard to conflict‑of‑laws rules.</p>
+      </section>
+
+      <section class="section">
+        <h2>2) Privacy Policy</h2>
+        <h3>2.1 Data We Collect</h3>
+        <ul>
+          <li><strong>Account Data:</strong> name, email, phone.</li>
+          <li><strong>Booking Data:</strong> chosen location, service, time, notes.</li>
+          <li><strong>Device & Usage Data:</strong> app version, device model, OS, language, diagnostic events, IP‑derived city/country.</li>
+          <li><strong>Support Data:</strong> messages and attachments you send us.</li>
+        </ul>
+        <h3>2.2 How We Use Data</h3>
+        <ul>
+          <li>Provide and improve the App, process bookings, send confirmations and reminders.</li>
+          <li>Customer support, safety, fraud prevention, analytics, and product research.</li>
+          <li>With your consent, optional notifications and tips.</li>
+        </ul>
+        <h3>2.3 Legal Bases (GDPR)</h3>
+        <ul>
+          <li><em>Contract:</em> to deliver the App and bookings.</li>
+          <li><em>Legitimate interests:</em> safety, analytics, service improvement.</li>
+          <li><em>Consent:</em> notifications/marketing where required.</li>
+          <li><em>Legal obligation:</em> comply with tax or law‑enforcement requests.</li>
+        </ul>
+        <h3>2.4 Sharing</h3>
+        <ul>
+          <li>With car wash providers to fulfill your booking.</li>
+          <li>With service vendors (hosting, analytics, payment) under confidentiality and data‑processing terms.</li>
+          <li>When required by law or to protect rights and safety.</li>
+        </ul>
+        <h3>2.5 International Transfers</h3>
+        <p>Your data may be processed outside your country. We use appropriate safeguards such as contractual clauses when required.</p>
+        <h3>2.6 Data Retention</h3>
+        <p>We keep personal data only as long as needed for the purposes above and to comply with legal obligations. Typical retention: account & booking records up to 3 years after last activity; diagnostics up to 12 months.</p>
+        <h3>2.7 Your Rights</h3>
+        <ul>
+          <li>Access, rectify, delete, or export your data.</li>
+          <li>Object or restrict certain processing.</li>
+          <li>Withdraw consent at any time (where processing relies on consent).</li>
+          <li>File a complaint with your local data authority.</li>
+        </ul>
+        <p>To exercise rights, email <a href="mailto:ngoannhan3626@gmail.com?subject=Privacy%20Request">ngoannhan3626@gmail.com</a> from your registered address.</p>
+        <h3>2.8 Children</h3>
+        <p>We do not knowingly collect data from children under 16.</p>
+        <h3>2.9 Security</h3>
+        <p>We use technical and organizational safeguards (encryption in transit, access controls). No method is 100% secure.</p>
+        <h3>2.10 Data Deletion</h3>
+        <p>Send a “Data Deletion Request” to <a href="mailto:ngoannhan3626@gmail.com?subject=Data%20Deletion%20Request">ngoannhan3626@gmail.com</a>. We will verify and delete or anonymize data unless retention is legally required.</p>
+        <h3>2.11 Contacts</h3>
+        <p>Data controller and app publisher: <strong>Kramarenko Olena</strong> — 17 Rishelievska Street, Odessa 65023, Україна • Phone: <a href="tel:+134613669989">+134613669989</a> / <a href="tel:+18726399824">+18726399824</a>.</p>
+      </section>
+    </div>
+
+    <section class="section" style="margin-top:20px">
+      <h2>3) Additional Notices</h2>
+      <ul>
+        <li><strong>Apple‑Specific:</strong> These Terms are between you and the Developer, not Apple. Apple is not responsible for support, claims, or maintenance of the App. Your use must comply with the App Store Terms and Conditions.</li>
+        <li><strong>Contact:</strong> Support in English at <a href="mailto:ngoannhan3626@gmail.com">ngoannhan3626@gmail.com</a>. Business hours: Mon–Fri 9:00–17:00 (UTC+2).</li>
+        <li><strong>Updates:</strong> We will update this page when policies change. Material changes will be highlighted for a reasonable time.</li>
+      </ul>
+      <p class="kudos">Last updated: 10.11.2025 • Language: English</p>
+    </section>
+
+    <div class="wave" aria-hidden="true"></div>
+
+    <section class="section" style="margin-top:10px">
+      <h2>Contact & Company</h2>
+      <p><strong>App:</strong> Polish Post Pilot</p>
+      <p><strong>Developer:</strong> Kramarenko Olena</p>
+      <p><strong>Address:</strong> 17 Rishelievska Street / Odessa 65023 / Україна</p>
+      <p><strong>Email:</strong> <a href="mailto:ngoannhan3626@gmail.com">ngoannhan3626@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+134613669989">+134613669989</a> / <a href="tel:+18726399824">+18726399824</a></p>
+    </section>
+
+    <p class="legal" style="margin-top:16px">This page is provided for general informational purposes and does not constitute legal advice. For requirements specific to your jurisdiction, consult qualified counsel.</p>
+  </main>
+</body>
+</html>
